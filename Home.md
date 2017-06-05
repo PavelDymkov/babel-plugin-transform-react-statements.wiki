@@ -1,1 +1,1 @@
-Плагин для Babel, кторый добавляет выражения в виде React-компонентов, такие, как \<For/>, \<If/>, \<Switch/>.
+babel-plugin-transform-react-statements
